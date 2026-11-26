@@ -1,0 +1,26 @@
+{
+  "name": "sistema-estoque",
+  "version": "1.0.0",
+  "description": "Projeto desenvolvido em Python como atividade prática de desenvolvimento de software.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite frontend --host 0.0.0.0",
+    "build": "vite build frontend",
+    "preview": "vite preview frontend --host 0.0.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mer6b13/sistema-estoque-.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mer6b13/sistema-estoque-/issues"
+  },
+  "homepage": "https://github.com/mer6b13/sistema-estoque-#readme",
+  "devDependencies": {
+    "vite": "^8.3.8"
+  }
+}

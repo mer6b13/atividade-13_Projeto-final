@@ -1,4 +1,8 @@
-const API_URL = "/produtos";
+const API_URL = import.meta.env.VITE_API_URL;
+    window.location.port === "4173" ||
+    window.location.port === "5173"
+        ? "http://127.0.0.1:5000/produtos"
+        : "/produtos";
 
 const formulario = document.getElementById("form-produto");
 const listaProdutos = document.getElementById("lista-produtos");

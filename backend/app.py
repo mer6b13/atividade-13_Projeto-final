@@ -1,4 +1,5 @@
 from flask import Flask, jsonify, request, send_from_directory
+from flask_cors import CORS
 from database import conectar, criar_tabela
 
 app = Flask(
@@ -6,6 +7,8 @@ app = Flask(
     static_folder="../frontend",
     static_url_path=""
 )
+CORS(app)
+
 
 # Criar banco de dados e tabela
 criar_tabela()
